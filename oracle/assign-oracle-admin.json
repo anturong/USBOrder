@@ -1,0 +1,114 @@
+[
+  {
+    "id": "assign-C-Z",
+    "success": false,
+    "message": "目标盘符 C: 不合法：只允许 D–Z（A/B 为软驱保留，C 为系统盘）。",
+    "letter": "Z:",
+    "letters": "CDEFGZ"
+  },
+  {
+    "id": "assign-y-y",
+    "success": false,
+    "message": "卷已经在 Y: 上，无需改派。",
+    "letter": "Z:",
+    "letters": "CDEFGZ"
+  },
+  {
+    "id": "assign-Y-null",
+    "success": false,
+    "message": "该卷当前没有盘符，无法按盘符定位；请改用卷标识分配。",
+    "letter": "Z:",
+    "letters": "CDEFGZ"
+  },
+  {
+    "id": "assign-Y-Q",
+    "success": false,
+    "message": "找不到盘符 Q: 对应的卷。",
+    "letter": "Z:",
+    "letters": "CDEFGZ"
+  },
+  {
+    "id": "assignvol-empty",
+    "success": false,
+    "message": "卷标识为空，无法分配盘符。",
+    "letter": "Z:",
+    "letters": "CDEFGZ"
+  },
+  {
+    "id": "assignvol-space",
+    "success": false,
+    "message": "卷标识为空，无法分配盘符。",
+    "letter": "Z:",
+    "letters": "CDEFGZ"
+  },
+  {
+    "id": "assignvol-zero",
+    "success": false,
+    "message": "找不到卷：\\\\?\\Volume{00000000-0000-0000-0000-000000000000}\\",
+    "letter": "Z:",
+    "letters": "CDEFGZ"
+  },
+  {
+    "id": "assignvol-C",
+    "success": false,
+    "message": "目标盘符 C: 不合法：只允许 D–Z（A/B 为软驱保留，C 为系统盘）。",
+    "letter": "Z:",
+    "letters": "CDEFGZ"
+  },
+  {
+    "id": "remove-empty",
+    "success": false,
+    "message": "卷标识为空，无法移除盘符。",
+    "letter": "Z:",
+    "letters": "CDEFGZ"
+  },
+  {
+    "id": "remove-zero",
+    "success": false,
+    "message": "找不到卷：\\\\?\\Volume{00000000-0000-0000-0000-000000000000}\\",
+    "letter": "Z:",
+    "letters": "CDEFGZ"
+  },
+  {
+    "id": "move-Z-to-Y",
+    "success": true,
+    "message": "盘符已设为 Y:",
+    "letter": "Y:",
+    "letters": "CDEFGY"
+  },
+  {
+    "id": "move-Y-to-Z",
+    "success": true,
+    "message": "盘符已设为 Z:",
+    "letter": "Z:",
+    "letters": "CDEFGZ"
+  },
+  {
+    "id": "assign-same-Z",
+    "success": true,
+    "message": "盘符已设为 Z:",
+    "letter": "Z:",
+    "letters": "CDEFGZ"
+  },
+  {
+    "id": "assign-occupied-D",
+    "success": false,
+    "message": "分配盘符失败（D:）：不可用 ",
+    "letter": "Z:",
+    "letters": "CDEFGZ"
+  },
+  {
+    "id": "remove-Z",
+    "success": true,
+    "message": "盘符已移除。",
+    "letter": "",
+    "letters": "CDEFG"
+  },
+  {
+    "id": "restore-Z",
+    "success": true,
+    "message": "盘符已设为 Z:",
+    "letter": "Z:",
+    "letters": "CDEFGZ"
+  }
+]

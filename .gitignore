@@ -2,18 +2,28 @@
 bin/
 obj/
 dist/
+target/
 src/UsbConfigEditor/wwwroot/
-
-# 安装包产物
-*.msi
-installer/Generated.wxs
+usbui/web/dist/
 
 # 前端依赖
 node_modules/
 
-# 运行时产物与日志
+# 安装包产物
+*.msi
+installer/Generated.wxs
+release/*.zip
+release/*.exe
+
+# 运行时产物、本地测试数据与日志
+editor-testdata*/
+usbsvc-testdata*/
 *.log
 logs/
+
+# 差分对照工具 / oracle 的构建产物
+oracle/**/bin/
+oracle/**/obj/
 
 # 本机运维脚本（含本机绝对路径，不入库）
 deploy/replace-install.ps1
@@ -27,7 +37,3 @@ deploy/replace-install.ps1
 # 系统
 Thumbs.db
 .DS_Store
-
-# ��������
-release/*.zip
-release/*.exe

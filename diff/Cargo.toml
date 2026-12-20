@@ -1,0 +1,21 @@
+[package]
+name = "usbcore-diff"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "usbcore-diff"
+path = "src/main.rs"
+
+[[bin]]
+name = "usbwin-diff"
+path = "src/bin/usbwin-diff.rs"
+
+[[bin]]
+name = "assign-diff"
+path = "src/bin/assign-diff.rs"
+
+[dependencies]
+usbcore = { path = "../usbcore" }
+usbwin = { path = "../usbwin" }
+serde_json = "1"

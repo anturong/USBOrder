@@ -1,0 +1,17 @@
+[package]
+name = "usbwin"
+version = "0.1.0"
+edition = "2021"
+description = "USBOrder Windows 枚举层（替代 WMI）：CfgMgr32 / SetupAPI / 存储 IOCTL"
+
+[dependencies]
+usbcore = { path = "../usbcore" }
+windows-sys = { version = "0.101.0", features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_Storage_FileSystem",
+    "Win32_System_IO",
+    "Win32_System_Ioctl",
+    "Win32_System_Threading",
+    "Win32_Devices_DeviceAndDriverInstallation",
+] }

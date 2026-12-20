@@ -1,0 +1,8 @@
+[workspace]
+members = ["usbcore", "usbwin", "usbsvc", "diff", "usbui"]
+exclude = ["vendor/wry"]
+resolver = "2"
+
+[patch.crates-io]
+# 本地补丁：修复 add_script_to_execute_on_document_created 初始化阻塞（见 vendor/wry/src/webview2/mod.rs）
+wry = { path = "vendor/wry" }

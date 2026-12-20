@@ -1,0 +1,4 @@
+# 静态链接 MSVC C 运行时（vcruntime/ucrt），让发布的 exe 不依赖 VC++ 可再发行组件，
+# 在没装 VC++ Redistributable 的干净 Windows 上也能直接运行。
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]

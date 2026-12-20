@@ -1,0 +1,33 @@
+[package]
+name = "usbui"
+version = "0.1.0"
+edition = "2021"
+description = "USBOrder 配置编辑器（Rust + WebView2 宿主）"
+
+[[bin]]
+name = "usbconfigeditor"
+path = "src/main.rs"
+
+[dependencies]
+usbcore = { path = "../usbcore" }
+usbwin = { path = "../usbwin" }
+chrono = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+wry = "0.58"
+tao = "0.38"
+rust-embed = "8"
+windows-sys = { version = "0.101.0", features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_Security_Authorization",
+    "Win32_Security_Authentication_Identity",
+    "Win32_System_Services",
+    "Win32_System_Registry",
+    "Win32_System_Threading",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Console",
+    "Win32_NetworkManagement_NetManagement",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_UI_Shell",
+] }
